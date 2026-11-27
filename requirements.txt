@@ -10,8 +10,11 @@ langchain-community
 langchain-openai
 langchain-tavily
 langchain-pinecone
+langchain_huggingface
 langchain-text-splitters
+langchain-groq
 
+sentence_transformers
 pinecone
 openai
 
